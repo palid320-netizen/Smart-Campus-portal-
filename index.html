@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Campus Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HOME / WELCOME PAGE ================= -->
+
+    <section id="homePage" class="page home-page">
+
+        <div class="welcome-card">
+
+            <div class="logo">🎓</div>
+
+            <h1>Smart Campus</h1>
+
+            <p class="subtitle">
+                Student Management Portal
+            </p>
+
+            <div class="welcome-line"></div>
+
+            <h2>Welcome to Smart Campus</h2>
+
+            <p>
+                A simple and smart platform for students to
+                access their academic information.
+            </p>
+
+            <button class="main-btn" onclick="showLogin()">
+                Student Login
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOGIN PAGE ================= -->
+
+    <section id="loginPage" class="page login-page hidden">
+
+        <div class="login-card">
+
+            <div class="logo">🎓</div>
+
+            <h1>Smart Campus</h1>
+
+            <p class="subtitle">
+                Student Portal Login
+            </p>
+
+            <label>Student ID</label>
+
+            <input
+                type="text"
+                id="studentId"
+                placeholder="Enter Student ID"
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+            >
+
+            <button class="main-btn" onclick="login()">
+                Login
+            </button>
+
+            <button class="back-btn" onclick="showHome()">
+                ← Back to Home
+            </button>
+
+            <p id="loginMessage"></p>
+
+            <div class="demo-box">
+                <b>Demo Login</b><br><br>
+
+                Student ID: chanda7585<br>
+                Password: 2007
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <section id="dashboardPage" class="hidden">
+
+        <!-- NAVBAR -->
+
+        <nav class="navbar">
+
+            <div class="brand">
+                🎓 Smart Campus
+            </div>
+
+            <button class="logout-btn" onclick="logout()">
+                Logout
+            </button>
+
+        </nav>
+
+
+        <!-- DASHBOARD CONTENT -->
+
+        <main class="dashboard">
+
+            <div class="dashboard-header">
+
+                <h1>
+                    Welcome, Chanda Kumari 👋
+                </h1>
+
+                <p>
+                    Student Dashboard
+                </p>
+
+            </div>
+
+
+            <!-- STUDENT INFORMATION -->
+
+            <div class="student-info">
+
+                <h2>Chanda Kumari</h2>
+
+                <p>
+                    Student ID: <b>chanda7585</b>
+                </p>
+
+                <p>
+                    Course: B.Sc. IT
+                </p>
+
+            </div>
+
+
+            <!-- DASHBOARD CARDS -->
+
+            <div class="cards">
+
+
+                <!-- PROFILE -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-icon">
+                        👤
+                    </div>
+
+                    <h3>Profile</h3>
+
+                    <p>
+                        View your student profile
+                    </p>
+
+                    <button onclick="showProfile()">
+                        Open
+                    </button>
+
+                </div>
+
+
+                <!-- ATTENDANCE -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-icon">
+                        📊
+                    </div>
+
+                    <h3>Attendance</h3>
+
+                    <p>
+                        Check your attendance
+                    </p>
+
+                    <button onclick="showAttendance()">
+                        Open
+                    </button>
+
+                </div>
+
+
+                <!-- TIMETABLE -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-icon">
+                        🕐
+                    </div>
+
+                    <h3>Timetable</h3>
+
+                    <p>
+                        View your class timetable
+                    </p>
+
+                    <button onclick="showTimetable()">
+                        Open
+                    </button>
+
+                </div>
+
+
+                <!-- MARKS -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-icon">
+                        📝
+                    </div>
+
+                    <h3>Marks</h3>
+
+                    <p>
+                        Check examination marks
+                    </p>
+
+                    <button onclick="showMarks()">
+                        Open
+                    </button>
+
+                </div>
+
+
+                <!-- NOTICES -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-icon">
+                        📢
+                    </div>
+
+                    <h3>Notices</h3>
+
+                    <p>
+                        View college notices
+                    </p>
+
+                    <button onclick="showNotices()">
+                        Open
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- CONTENT AREA -->
+
+            <div id="contentArea" class="content-area">
+
+                <h2>
+                    Select an option above
+                </h2>
+
+                <p>
+                    Your selected information will appear here.
+                </p>
+
+            </div>
+
+        </main>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
